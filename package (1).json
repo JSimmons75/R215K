@@ -1,0 +1,12 @@
+{
+  "name": "hijack-tch-r215k-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hijack x TCH R215K Tiger Team Activity Board (static dashboard)",
+  "scripts": {
+    "start": "serve -s . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
